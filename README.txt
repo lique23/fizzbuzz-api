@@ -1,8 +1,8 @@
-FizzBuzz API
+#FizzBuzz API
 
 This is a simple Golang FizzBuzz API. It replaces numbers with fizz, buzz or fizzbuzz and keeps stats of requests.
 
-How to run:
+##How to run:
 
 Make sure Go is installed (go version)
 
@@ -10,7 +10,7 @@ Open project folder
 
 Run: go run main.go
 
-TESTS (in browser):
+##TESTS (in browser):
 Quick Browser Test URLs
 
 Standard FizzBuzz – http://localhost:8080/fizzbuzz?int1=3&int2=5&limit=15&str1=fizz&str2=buzz
@@ -28,7 +28,7 @@ Negative value – http://localhost:8080/fizzbuzz?int1=-3&int2=5&limit=15&str1=f
 Stats after requests – http://localhost:8080/stats
 
 
-Notes:
+###Notes:
 
 GET or POST work
 
